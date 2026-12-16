@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lê Bảo Hoàng — Graphic Design &amp; Motion</title>
+  <meta
+    name="description"
+    content="Portfolio Lê Bảo Hoàng — Thiết kế đồ họa, TVC quảng cáo, Motion Graphics, Documentary Shorts và Ấn phẩm in ấn."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lê Bảo Hoàng — Graphic Design &amp; Motion" />
+  <meta
+    property="og:description"
+    content="Tuyển chọn TVC quảng cáo, Motion Graphics, Reels/Shorts và Ấn phẩm Thiết kế &amp; In ấn."
+  />
+  <meta property="og:image" content="assets/posters/mf159-v4.webp" />
+  <meta name="theme-color" content="#0B0B0D" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0B0D'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='600' font-size='28' fill='%23FFFFFF'%3EH%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Clean Swiss Neo-Grotesque Typography (Full Vietnamese support) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Library Styles: Plyr Video Player & PhotoSwipe v5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/plyr@3.7.8/dist/plyr.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css" />
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: "#0B0B0D",
+            "obsidian-2": "#141417",
+            paper: "#F7F7F5",
+            "paper-2": "#ECECE8",
+            ink: "#111113",
+            "ink-soft": "#5C5C64",
+          },
+          fontFamily: {
+            sans: ['"Inter"', "-apple-system", "BlinkMacSystemFont", "Segoe UI", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-obsidian text-white font-sans antialiased selection:bg-white selection:text-obsidian">
+  <!-- Custom Magnetic Cursor (Desktop Fine Pointer) -->
+  <div id="customCursor" class="custom-cursor" aria-hidden="true">
+    <span class="custom-cursor-label" id="customCursorLabel">XEM</span>
+  </div>
+
+  <!-- Adaptive Minimal Glass Header -->
+  <header id="siteHeader" class="site-header is-dark">
+    <div class="site-container flex items-center justify-between h-[68px] gap-4">
+      <a href="#top" class="text-[15px] font-semibold tracking-[-0.02em] focus-ring rounded-md" data-scroll-to="#top">
+        Lê Bảo Hoàng
+      </a>
+
+      <nav class="flex items-center gap-6 sm:gap-8" aria-label="Điều hướng chính">
+        <a href="#works" class="nav-link focus-ring" data-scroll-to="#works">Tác phẩm</a>
+        <a href="#contact" class="nav-link focus-ring" data-scroll-to="#contact">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 01. DARK CINEMA SHOWREEL ==================== -->
+    <section id="top" class="bg-obsidian text-white pt-[112px] sm:pt-[132px] pb-16 sm:pb-24">
+      <div class="site-container">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-10 sm:mb-14">
+          <div class="lg:col-span-7">
+            <h1 class="hero-reveal text-[clamp(32px,4.6vw,64px)] font-semibold leading-[1.08] tracking-[-0.04em] text-white">
+              Thiết kế đồ họa,<br />
+              TVC &amp; Motion Graphics.
+            </h1>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-5 lg:pb-1">
+            <p class="hero-reveal text-[15px] sm:text-[16px] leading-[1.68] text-zinc-400">
+              Hơn 10 năm kinh nghiệm thực chiến từ TVC quảng cáo, video chuyển động, ấn phẩm in ấn đến lập trình web.
+            </p>
+
+            <div class="hero-reveal flex flex-wrap items-center gap-3">
+              <button
+                type="button"
+                id="heroPlayShowreel"
+                class="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-obsidian text-[13.5px] font-medium hover:bg-zinc-200 transition-colors focus-ring"
+              >
+                <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
+                <span>Xem Showreel</span>
+              </button>
+
+              <a
+                href="#works"
+                data-scroll-to="#works"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-white/15 text-[13.5px] font-medium text-zinc-300 hover:border-white/35 hover:text-white transition-colors focus-ring"
+              >
+                <span>Xem tác phẩm</span>
+                <i data-lucide="arrow-down" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clean Cinema Showreel Stage (True 16:9) -->
+        <div class="hero-reveal">
+          <div class="cinema-frame group" id="heroStageCard" data-cursor="PLAY">
+            <button
+              type="button"
+              id="heroStageTrigger"
+              class="cinema-media-trigger focus-ring"
+              aria-label="Phát Showreel có âm thanh"
+            >
+              <img
+                id="heroReelPoster"
+                src="assets/posters/mf159-v4.webp"
+                alt="MobiFone MF159 — TVC Ra mắt Gói cước 5G"
+                class="cinema-poster"
+                fetchpriority="high"
+                decoding="async"
+              />
+              <video
+                id="heroReelVideo"
+                class="cinema-video"
+                src="assets/videos/mf159-v4.mp4"
+                poster="assets/posters/mf159-v4.webp"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+              ></video>
+
+              <div class="cinema-hud-bottom">
+                <div class="text-left min-w-0">
+                  <p class="text-[12px] text-white/70 mb-1" id="heroReelMeta">
+                    TVC &amp; Motion · 00:40
+                  </p>
+                  <p class="text-[15px] sm:text-[19px] font-medium text-white tracking-[-0.02em] truncate" id="heroReelTitle">
+                    MobiFone MF159 — TVC Ra mắt Gói cước 5G
+                  </p>
+                </div>
+
+                <span class="cinema-play-pill shrink-0">
+                  <i data-lucide="volume-2" class="w-4 h-4"></i>
+                  <span class="hidden sm:inline">Xem có tiếng</span>
+                  <span class="sm:hidden">Phát</span>
+                </span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02. EDITORIAL LIGHT GALLERY ==================== -->
+    <section id="works" class="bg-paper text-ink py-16 sm:py-24" data-theme="light">
+      <div class="site-container">
+        <!-- Section Title & Sticky Filter Bar -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-8 border-b border-ink/10">
+          <h2 class="text-[clamp(26px,3.2vw,40px)] font-semibold tracking-[-0.035em] leading-[1.1] text-ink">
+            Tác phẩm
+          </h2>
+
+          <div class="filter-dock" id="filterDock">
+            <div class="filter-scroll no-scrollbar" role="group" aria-label="Lọc danh mục tác phẩm" id="filterBar">
+              <button type="button" class="filter-pill is-active focus-ring" data-filter="all" aria-pressed="true">
+                <span>Tất cả</span>
+                <span class="filter-count" data-count="all">17</span>
+              </button>
+              <button type="button" class="filter-pill focus-ring" data-filter="tvc" aria-pressed="false">
+                <span>TVC &amp; Motion</span>
+                <span class="filter-count" data-count="tvc">5</span>
+              </button>
+              <button type="button" class="filter-pill focus-ring" data-filter="documentary" aria-pressed="false">
+                <span>Documentary &amp; Shorts</span>
+                <span class="filter-count" data-count="documentary">6</span>
+              </button>
+              <button type="button" class="filter-pill focus-ring" data-filter="design" aria-pressed="false">
+                <span>Đồ họa &amp; In ấn</span>
+                <span class="filter-count" data-count="design">6</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Gallery Groups Container -->
+        <div id="worksContainer" class="flex flex-col gap-16 sm:gap-20 mt-10 sm:mt-14"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 03. DARK MINIMAL CONTACT & FOOTER ==================== -->
+    <section id="contact" class="bg-obsidian text-white pt-20 sm:pt-24 pb-12" data-theme="dark">
+      <div class="site-container">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-16 border-b border-white/10">
+          <div class="lg:col-span-5">
+            <h2 class="text-[clamp(30px,4vw,52px)] font-semibold tracking-[-0.04em] leading-[1.08] text-white mb-4">
+              Liên hệ
+            </h2>
+            <p class="text-[15px] leading-[1.68] text-zinc-400 max-w-[380px]">
+              Lê Bảo Hoàng — Huế, Việt Nam.<br />
+              Triển khai trực tiếp không qua trung gian.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-5">
+            <div class="flex flex-col gap-3">
+              <div class="contact-card group">
+                <div class="min-w-0">
+                  <p class="text-[12px] text-zinc-500 mb-1">Email</p>
+                  <a
+                    href="mailto:hoanglb.dev@gmail.com"
+                    class="text-[18px] sm:text-[23px] font-medium tracking-[-0.02em] text-white group-hover:text-zinc-300 transition-colors break-all"
+                  >
+                    hoanglb.dev@gmail.com
+                  </a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-pill focus-ring"
+                  data-copy="hoanglb.dev@gmail.com"
+                  aria-label="Sao chép email"
+                >
+                  <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                  <span>Copy</span>
+                </button>
+              </div>
+
+              <div class="contact-card group">
+                <div class="min-w-0">
+                  <p class="text-[12px] text-zinc-500 mb-1">Điện thoại / Zalo</p>
+                  <a
+                    href="tel:0325110306"
+                    class="text-[18px] sm:text-[23px] font-medium tracking-[-0.02em] text-white group-hover:text-zinc-300 transition-colors"
+                  >
+                    0325 110 306
+                  </a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-pill focus-ring"
+                  data-copy="0325110306"
+                  aria-label="Sao chép số điện thoại"
+                >
+                  <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2.5 pt-1">
+              <a
+                href="https://zalo.me/0325110306"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill focus-ring"
+              >
+                <span>Zalo</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 opacity-60"></i>
+              </a>
+              <a
+                href="https://www.behance.net/lehoang78"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill focus-ring"
+              >
+                <span>Behance</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 opacity-60"></i>
+              </a>
+              <a
+                href="https://xuongweb.cloud/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill focus-ring"
+              >
+                <span>xuongweb.cloud</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 opacity-60"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 text-[13px] text-zinc-500">
+          <span>© <span id="yearNow">2026</span> Lê Bảo Hoàng</span>
+          <a
+            href="#top"
+            data-scroll-to="#top"
+            class="inline-flex items-center gap-1.5 text-zinc-400 hover:text-white transition-colors focus-ring rounded-full px-3 py-1"
+          >
+            <span>Lên đầu trang</span>
+            <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+          </a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== CINEMA VIDEO MODAL (PLYR) ==================== -->
+  <div
+    class="cinema-modal"
+    id="videoModal"
+    aria-hidden="true"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="vmTitle"
+  >
+    <div class="cinema-modal-backdrop" data-close-modal></div>
+    <div class="cinema-modal-panel" tabindex="-1">
+      <div class="cinema-modal-topbar">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span class="text-[13px] font-medium text-white truncate" id="vmCategory"></span>
+          <span class="text-white/25 hidden sm:inline" aria-hidden="true">·</span>
+          <span class="text-[12.5px] text-zinc-400 truncate hidden sm:inline" id="vmFormat"></span>
+        </div>
+
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button
+            type="button"
+            class="modal-icon-btn focus-ring"
+            id="vmPrevProject"
+            aria-label="Video trước"
+            title="Video trước"
+          >
+            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+          </button>
+          <button
+            type="button"
+            class="modal-icon-btn focus-ring"
+            id="vmNextProject"
+            aria-label="Video tiếp theo"
+            title="Video tiếp theo"
+          >
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+          <button
+            type="button"
+            class="modal-icon-btn focus-ring"
+            id="vmShareBtn"
+            aria-label="Sao chép liên kết tác phẩm"
+            title="Sao chép liên kết tác phẩm"
+          >
+            <i data-lucide="link-2" class="w-4 h-4"></i>
+          </button>
+          <button
+            type="button"
+            class="modal-icon-btn modal-close-btn focus-ring"
+            data-close-modal
+            aria-label="Đóng"
+            title="Đóng (ESC)"
+          >
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="cinema-modal-body">
+        <div class="cinema-modal-stage" id="vmStage"></div>
+
+        <aside class="cinema-modal-info">
+          <div class="flex items-center gap-2 sm:hidden mb-1">
+            <span class="text-[12px] text-zinc-400" id="vmFormatMobile"></span>
+          </div>
+          <h3 id="vmTitle" class="text-[19px] sm:text-[21px] font-semibold tracking-[-0.025em] text-white leading-[1.3]"></h3>
+          <p id="vmRole" class="text-[13px] text-zinc-400"></p>
+          <p id="vmDesc" class="text-[14px] leading-[1.7] text-zinc-300"></p>
+          <div id="vmTags" class="flex flex-wrap gap-1.5 pt-2"></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="studio-toast" id="toast" role="status" aria-live="polite">
+    <i data-lucide="check" class="w-4 h-4 text-white shrink-0"></i>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- Pro Libraries (UMD — works on both file:// and GitHub Pages) -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.475.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/Flip.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/plyr@3.7.8/dist/plyr.polyfilled.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js"></script>
+
+  <script src="data/projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
